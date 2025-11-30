@@ -1,0 +1,188 @@
+👤 Mode de travail
+
+Projet réalisé seul dans le cadre du Checkpoint.
+
+📌 Description du projet
+
+Tunisia Camping Hub est une plateforme web complète destinée à organiser, connecter et faciliter l’expérience de camping pour la communauté tunisienne.
+
+L’application contient 4 modules principaux :
+
+🌍 1. Lieux de camping
+
+Liste des spots de camping en Tunisie
+
+Détails d’un lieu (photos, description, carte…)
+
+CRUD : Ajouter, modifier, supprimer, afficher
+
+📝 2. Communauté (Posts)
+
+Publier des posts / expériences
+
+Consulter les posts
+
+Modifier ou supprimer son post (CRUD)
+
+🛒 3. Boutique d’équipements
+
+Voir les produits
+
+Ajouter / modifier / supprimer un produit
+
+Gestion CRUD complète
+
+🤝 4. Camp Connect (fonctionnalité principale)
+
+Une fonctionnalité collaborative pour :
+
+Organiser des voyages de groupe
+
+Partager une liste de colisage
+
+Répartir les dépenses
+
+Gérer les membres d’un groupe
+
+🧱 Architecture technique
+🔹 Frontend (React.js)
+
+Réalisé avec React.js (Redux si besoin)
+
+Interface responsive (mobile + desktop)
+
+Appels API via Axios
+
+Pages :
+
+Accueil
+
+Lieux
+
+Détails lieux
+
+Posts
+
+Boutique
+
+Camp Connect
+
+CRUD complet
+
+🔹 Backend (Node.js + Express)
+
+API RESTful
+
+Architecture MVC
+
+MongoDB avec Mongoose
+
+Collections :
+
+places
+
+posts
+
+products
+
+campGroups
+
+🔹 Base de données : MongoDB
+
+Stockage NoSQL
+
+Schémas optimisés avec Mongoose
+⚙️ Technologies utilisées:
+| Côté     | Technologies            |
+| -------- | ----------------------- |
+| Frontend | React.js, HTML, CSS, JS |
+| Backend  | Node.js, Express.js     |
+| Database | MongoDB                 |
+| Outils   | Postman, GitHub, VSCode |
+
+
+Structure recommandée
+/tunisia-camping-hub
+  /frontend
+    /src
+      /components
+      /pages
+      /services
+      App.js
+
+  /backend
+    /models
+    /routes
+    /controllers
+    /middlewares
+    server.js
+
+🚀 Installation
+Backend :
+cd backend
+npm install
+npm start
+
+Frontend :
+cd frontend
+npm install
+npm start
+
+✔️ Statut du projet
+
+Brouillon soumis pour validation — Travail individuel.
+
+🔗 Lien GitHub
+
+(à mettre après création du repo)
+
+📝 2. Texte à envoyer à ton instructeur (pour le brouillon Checkpoint)
+
+➡️ Copie-colle ce texte dans la plateforme de soumission.
+
+Bonjour,
+
+Je travaille seul pour ce projet.
+J’ai choisi de réaliser l’application Tunisia Camping Hub, une plateforme web complète pour la communauté des campeurs en Tunisie.
+
+Le projet inclut :
+
+Un frontend React.js (responsive)
+
+Un backend Node.js / Express.js
+
+Une base de données MongoDB
+
+Un CRUD complet sur : lieux, posts, boutique
+
+Une fonctionnalité collaborative "Camp Connect" pour organiser les voyages
+
+Voici le lien vers mon dépôt GitHub :
+👉 Je l’ajouterai une fois que vous aurez validé le brouillon.
+
+Merci.
+
+📂 3. Structure complète du projet (prête à copier dans ton projet)
+
+Tu peux créer tes dossiers comme ceci :
+
+tunisia-camping-hub/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── pages/
+│   │   ├── components/
+│   │   ├── services/
+│   │   ├── App.js
+│   │   └── index.js
+│   └── package.json
+│
+├── backend/
+│   ├── models/
+│   ├── controllers/
+│   ├── routes/
+│   ├── middlewares/
+│   ├── server.js
+│   └── package.json
+│
+└── README.md
